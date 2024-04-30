@@ -10,7 +10,7 @@ used fonts on Microsoft systems: Times New Roman, Arial, and Courier New.
 Name:             %{fontname}-fonts
 Summary:          Fonts to replace commonly used Microsoft Windows fonts
 Version:          2.1.3
-Release:          4%{?dist}
+Release:          5%{?dist}
 Epoch:            1
 License:          OFL
 URL:              https://github.com/liberationfonts/liberation-fonts
@@ -185,6 +185,10 @@ appstream-util validate-relax --nonet \
 %files
 
 %changelog
+* Mon Oct  2 2023 Akira TAGOH <tagoh@redhat.com> - 1:2.1.3-5
+- Add a substitute config for ArialMT again.
+  Resolves: RHEL-2273
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 1:2.1.3-4
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
